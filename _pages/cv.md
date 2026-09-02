@@ -72,6 +72,8 @@ nav_order: 3
 - [IFAC Distinguished Lecturer](https://www.ifac-control.org/areas/ifac-distinguished-lecturer-program), 2023-2026
 
 - Member of Korean Academy of Science and Technology, 2024
+ 
+- IFAC Outstanding Service Award, 2026
 
 - IEEE Fellow, 2026 (for contributions to control theory on multi-agent systems and disturbance observers)
 
