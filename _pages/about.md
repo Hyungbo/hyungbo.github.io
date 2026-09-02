@@ -6,7 +6,7 @@ subtitle: >
   Professor, <a href="http://ece.snu.ac.kr">Department of Electrical and Computer Engineering</a>, <br>
   Adjunct professor, <a href="http://www.math.snu.ac.kr">Department of Mathematical Sciences</a>, <br>
   PI, <a href="https://post.cdsl.kr">Control and Dynamic Systems Lab</a>, <br>
-  Director, Engineering Research Center for Trustworthy Distributed Physical Systems, <br>
+  Director, <a href="https://erc-trips.re.kr">Engineering Research Center for Trustworthy Distributed Physical Systems</a>, <br>
   at <a href="https://www.snu.ac.kr">Seoul National University</a>, Korea
   
 profile:
