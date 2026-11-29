@@ -41,6 +41,13 @@ email: hshim(at)snu.ac.kr
 - Nonlinear observers and stability analysis of nonlinear systems
 - Data-driven control
 
+
+<br><br><br>
+
+### Internship and Graduate Applications
+
+Please note that I receive a large number of emails about lab internships and master’s or Ph.D. applications. Due to the volume, I may not be able to respond to every inquiry. I will contact you if I’m interested in discussing your application further; otherwise, please assume that I’m unable to offer you a position.
+
 <!--
 ## And more...
 
